@@ -33,10 +33,11 @@ This game was developed as a final project to deepen my understanding of QT fram
 
 ## 👨‍💻 Author
 
-**Michael Llorens Barberá**  
+**Michael Llorens Barberà**  
 Full-stack Developer | JS, Kotlin, Java, Python, PHP, C++, Hibernate, Spring Boot, SQL, and APIs.  
-📧 [LinkedIn](https://www.linkedin.com/in/michael-llorens-barbera-32b9272b3/)  
-🌐 [Portfolio](https://github.com/Michael-Llorens)
+💼 [LinkedIn](https://www.linkedin.com/in/michael-llorens-barbera-32b9272b3/)  
+📧 [metalogicweb@gmail.com](mailto:metalogicweb@gmail.com)  
+🌐 [Portfolio](https://portafolio-michael-eight.vercel.app)
 
 ---
 
