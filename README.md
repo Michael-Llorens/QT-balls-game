@@ -47,3 +47,4 @@ Clone this repository and open it with Qt Creator:
 
 ```bash
 git clone https://github.com/Michael-Llorens/QT-balls-game.git
+```
